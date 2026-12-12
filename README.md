@@ -17,7 +17,7 @@ A word game for Windows. Make words from a small group of letters across 12 leve
 
 ## Play
 
-Download **LetterMix-win-x64.zip** from the [Releases page](../../releases), unzip it and run `LetterMix.exe`. Windows 10/11, 64-bit. .NET is included, and there is nothing to install.
+Download **LetterMix-Setup.exe** from the [Releases page](../../releases) and run it. It installs for just you (no admin rights needed) and adds a Start menu entry. Prefer no installer? Download **LetterMix-win-x64.zip**, unzip it and run `LetterMix.exe`. Windows 10/11, 64-bit; .NET is included. **LetterMix-Setup.zip** is the installer in a zip, in case your browser or email blocks a bare .exe.
 
 Windows SmartScreen may warn about an unrecognised app the first time because the game is not code-signed. Choose **More info**, then **Run anyway**.
 
@@ -34,8 +34,10 @@ dotnet build LetterMix.slnx -c Release
 Or open `LetterMix.slnx` in Visual Studio and press F5. To make the single-file release build:
 
 ```
-dotnet publish LetterMix.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true -p:DebugType=none
+dotnet publish LetterMix.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true -p:DebugType=none -o dist/publish
 ```
+
+The Windows installer is built with [Inno Setup](https://jrsoftware.org/isinfo.php) from `installer/LetterMix.iss` (the build command is at the top of that file).
 
 ## Data
 
