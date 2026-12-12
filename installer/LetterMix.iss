@@ -31,6 +31,7 @@ ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir=..\dist
 OutputBaseFilename=LetterMix-Setup
+SetupIconFile=..\LetterMix.ico
 UninstallDisplayIcon={app}\LetterMix.exe
 UninstallDisplayName=Letter Mix
 Compression=lzma2

@@ -69,6 +69,7 @@ public sealed class MainForm : Form
         _game = new Game(save.Level, save.Score, save.Powers);
 
         Text = "Letter Mix  by Wil Brown";
+        try { Icon = Icon.ExtractAssociatedIcon(Environment.ProcessPath!); } catch { }
         ClientSize = new Size(640, 850);
         MinimumSize = new Size(640, 640);
         StartPosition = FormStartPosition.CenterScreen;

@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <Version>1.1.0</Version>
+    <ApplicationIcon>LetterMix.ico</ApplicationIcon>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0-windows</TargetFramework>
     <Nullable>enable</Nullable>
