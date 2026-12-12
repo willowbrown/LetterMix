@@ -43,6 +43,10 @@ The Windows installer is built with [Inno Setup](https://jrsoftware.org/isinfo.p
 
 Progress is stored as plain text under `%APPDATA%\LetterMix`, with a folder per player. Nothing is uploaded anywhere.
 
+## Licence
+
+The code is released under the [MIT licence](LICENSE). The word lists in `Data/` come from the projects named below and keep their own licences.
+
 ## Credits
 
 Created by Wil Brown, written with Claude. Word lists: [dwyl/english-words](https://github.com/dwyl/english-words) (`words_alpha`) and [first20hours/google-10000-english](https://github.com/first20hours/google-10000-english) (common words).
